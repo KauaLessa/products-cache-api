@@ -159,12 +159,17 @@ switches the cache configuration and restarts the API.
 the code: architecture, stack and tools, read/write diagrams of both strategies, configuration
 parameters, measurement method, result files and what each number means.
 
+### Final Technical Report
+
+[docs/Relatorio_Tecnico_Final.pdf](docs/Relatorio_Tecnico_Final.pdf) (in Portuguese) Gathers the technical details
+regarding the project. 
+
 ## Status
 
 | # | Specification item | Status |
 |---|---|---|
 | 1 | API + database with reads and updates; no-cache baseline | ✅ |
-| 2 | Cache-aside with explicit key and TTL; measure hits, misses, latency, load on the source | 🟡 implemented, metrics and load generator ready; AWS measurements pending |
-| 3 | Write-through; write order and behavior when the cache update fails | 🟡 implemented (see [design notes](docs/caching-strategies.md#write-through)); AWS measurements pending |
-| 4 | Demonstrate invalidation/expiration and the staleness window | 🟡 building blocks ready |
-| 5 | Load tests with and without cache, scaling clients; percentiles, throughput, hit rate, costs | 🔴 |
+| 2 | Cache-aside with explicit key and TTL; measure hits, misses, latency, load on the source | ✅ |
+| 3 | Write-through; write order and behavior when the cache update fails | ✅ |
+| 4 | Demonstrate invalidation/expiration and the staleness window | ✅ |
+| 5 | Load tests with and without cache, scaling clients; percentiles, throughput, hit rate, costs | ✅ |
